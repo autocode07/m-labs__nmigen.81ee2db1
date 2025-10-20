@@ -224,8 +224,8 @@ class StatementTransformer(StatementVisitor):
         return Assume(self.on_value(stmt.test), _check=stmt._check, _en=stmt._en)
 
     def on_Switch(self, stmt):
-        cases = OrderedDict((k, self.on_statement(s)) for k, s in stmt.cases.items())
-        return Switch(self.on_value(stmt.test), cases)
+        """TODO: Implement this function"""
+        pass
 
     def on_statements(self, stmts):
         return _StatementList(flatten(self.on_statement(stmt) for stmt in stmts))

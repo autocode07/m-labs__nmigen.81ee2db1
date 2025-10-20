@@ -386,8 +386,9 @@ class Module(_ModuleBuilderRoot):
             self._pop_ctrl()
 
     @deprecated("`m.get_fragment(...)` is deprecated; use `m` instead")
-    def get_fragment(self, platform): # :deprecated:
-        return self.elaborate(platform)
+    def get_fragment(self, platform):
+        """TODO: Implement this function"""
+        pass
 
     @deprecated("`m.lower(...)` is deprecated; use `m` instead")
     def lower(self, platform): # :deprecated:

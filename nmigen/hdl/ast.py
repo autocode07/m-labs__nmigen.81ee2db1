@@ -532,7 +532,7 @@ class Repl(Value):
         return "(repl {!r} {})".format(self.value, self.count)
 
 
-class Signal(Value, DUID):
+class Signal(DUID):
     """A varying integer value.
 
     Parameters
